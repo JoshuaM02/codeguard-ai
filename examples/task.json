@@ -1,0 +1,5 @@
+{
+  "required_strings": ["def normalize_username", "casefold"],
+  "forbidden_strings": ["eval("],
+  "minimum_functions": 2
+}
